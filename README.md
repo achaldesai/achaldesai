@@ -12,11 +12,11 @@
 
 ---
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://api.boot.dev/v1/users/public/6c864dfd-81ed-4b90-abbf-df21d47fa128/thumbnail" />
 </p>
 
---- -->
+--- 
 
 ## 👨‍💻 About Me
 
