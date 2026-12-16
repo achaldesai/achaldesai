@@ -39,10 +39,10 @@
 
 🚀 Some repos worth checking out:
 
-- **Nostradamus** – API generator / scaffolding tool
-- **Algo Trade APP** - Algo based automatic trade side quest
-- **Monkey Interpreter in Go** – language interpreter project
-- **LightBulb UI** – smart bulb frontend control experiment
+- **[Algo Trade Service](https://github.com/achaldesai/algo-trade-app)** – TypeScript backend for trading Indian equities, on paper or through Zerodha ([try to break a live model of it](https://achald.me/#live-model))
+- **[Monkey Interpreter in Go](https://github.com/achaldesai/GoInterpreter)** – lexer, parser and evaluator ([run it in your browser](https://achald.me/#interpreter))
+- **[AI Coding Agent](https://github.com/achaldesai/boot-llm-bot)** – Python agent that uses Gemini function calling to read, write and run code
+- **[LightBulb UI](https://github.com/achaldesai/lightBulb)** – smart bulb control through the SmartThings API
 
 (See pinned repos on my profile 👇)
 
@@ -51,6 +51,9 @@
 ## 🤝 Connect
 
 <p align="center">
+  <a href="https://achald.me">
+    <img src="https://img.shields.io/badge/achald.me-083338?style=for-the-badge">
+  </a>
   <a href="https://github.com/achaldesai">
     <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github">
   </a>
